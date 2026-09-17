@@ -1,0 +1,3 @@
+[submodule "SpineSkeletonDataConverter"]
+	path = SpineSkeletonDataConverter
+	url = https://github.com/f14XuanLv/SpineSkeletonDataConverter.git

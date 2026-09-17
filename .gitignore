@@ -1,0 +1,7 @@
+build/
+.vscode/
+*.user
+*.suo
+__pycache__/
+*.py[cod]
+*$py.class
